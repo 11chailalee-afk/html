@@ -1,0 +1,169 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Franzen!</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #141e30, #243b55);
+      color: white;
+    }
+
+    .stars {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .star {
+      position: absolute;
+      color: white;
+      font-size: 20px;
+      animation: twinkle 2s infinite alternate;
+    }
+
+    .star:nth-child(1) { top: 10%; left: 15%; }
+    .star:nth-child(2) { top: 20%; left: 80%; animation-delay: .5s; }
+    .star:nth-child(3) { top: 70%; left: 10%; animation-delay: 1s; }
+    .star:nth-child(4) { top: 80%; left: 85%; animation-delay: .3s; }
+    .star:nth-child(5) { top: 40%; left: 90%; animation-delay: .8s; }
+    .star:nth-child(6) { top: 15%; left: 50%; animation-delay: 1.2s; }
+    .star:nth-child(7) { top: 85%; left: 45%; animation-delay: .7s; }
+
+    @keyframes twinkle {
+      from {
+        opacity: .3;
+        transform: scale(.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1.3);
+      }
+    }
+
+    .card {
+      position: relative;
+      z-index: 2;
+      width: 90%;
+      max-width: 500px;
+      padding: 50px 30px;
+      text-align: center;
+      border-radius: 25px;
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 30px rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .cake {
+      font-size: 75px;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      50% {
+        transform: translateY(-12px);
+      }
+    }
+
+    h1 {
+      margin-top: 15px;
+      font-size: 42px;
+      color: #fff;
+      text-shadow: 0 0 15px #8ec5ff;
+    }
+
+    h2 {
+      margin-top: 10px;
+      font-size: 30px;
+      color: #9dd7ff;
+    }
+
+    p {
+      margin-top: 20px;
+      line-height: 1.6;
+      font-size: 17px;
+      color: #e8f4ff;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: #ffffff;
+      color: #243b55;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: .3s;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 20px white;
+    }
+
+    #message {
+      display: none;
+      margin-top: 20px;
+      color: #fff;
+      font-size: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="stars">
+    <div class="star">✦</div>
+    <div class="star">★</div>
+    <div class="star">✧</div>
+    <div class="star">★</div>
+    <div class="star">✦</div>
+    <div class="star">✧</div>
+    <div class="star">★</div>
+  </div>
+
+  <div class="card">
+    <div class="cake">🎂</div>
+
+    <h1>Happy Birthday!</h1>
+    <h2>Franzen ✨</h2>
+
+    <p>
+      Wishing you a wonderful birthday filled with
+      happiness, laughter, fun, and unforgettable moments! 🎉
+    </p>
+
+    <button onclick="showMessage()">Click Me 🎁</button>
+
+    <div id="message">
+      🌟 Have an amazing birthday, Franzen! 🌟<br>
+      May all your wishes come true!
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
